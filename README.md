@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.png?v=2">
-  <img alt="Andres Herrera · Paletash · México / IPN" src="./assets/header-light.png?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Paletash/Paletash/blob/main/assets/header-dark.png?raw=true">
+  <img alt="Andres Herrera · Paletash · México / IPN" src="https://github.com/Paletash/Paletash/blob/main/assets/header-light.png?raw=true" width="100%">
 </picture>
 
 
@@ -50,6 +50,3 @@ Proyecto en Java para resolver sistemas de ecuaciones mediante el método de Gau
 
 
 [Ver todos mis repositorios](https://github.com/Paletash?tab=repositories)
-
-
-
