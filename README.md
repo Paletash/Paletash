@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Paletash/Paletash/blob/main/assets/header-dark.png?raw=true">
-  <img alt="Andres Herrera · Paletash · México / IPN" src="https://github.com/Paletash/Paletash/blob/main/assets/header-light.png?raw=true" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark-clean.png">
+  <img alt="Andres Herrera · Paletash · México / IPN" src="./assets/header-light-clean.png" width="100%">
 </picture>
 
 
